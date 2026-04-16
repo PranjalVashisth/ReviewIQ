@@ -1,0 +1,6 @@
+com/reviewiq/ai/controller/AiReviewController.class
+com/reviewiq/ai/service/AiReviewService.class
+com/reviewiq/ai/AiServiceApplication.class
+com/reviewiq/ai/dto/AiReviewRequest.class
+com/reviewiq/ai/service/HeuristicCodeReviewEngine.class
+com/reviewiq/ai/dto/AiReviewResponse.class

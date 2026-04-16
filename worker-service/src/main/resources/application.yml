@@ -1,0 +1,23 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: worker-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/reviewiq}
+    username: ${SPRING_DATASOURCE_USERNAME:reviewiq}
+    password: ${SPRING_DATASOURCE_PASSWORD:reviewiq}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  rabbitmq:
+    host: ${SPRING_RABBITMQ_HOST:localhost}
+    port: ${SPRING_RABBITMQ_PORT:5672}
+
+reviewiq:
+  ai:
+    base-url: ${REVIEWIQ_AI_BASE_URL:http://localhost:8082}
+  worker:
+    max-retries: ${REVIEWIQ_WORKER_MAX_RETRIES:3}

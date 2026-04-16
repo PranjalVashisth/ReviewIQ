@@ -1,0 +1,8 @@
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/WorkerServiceApplication.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/client/AiServiceClient.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/config/RabbitConfig.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/entity/ReviewJob.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/entity/ReviewStatus.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/messaging/ReviewRequestedMessage.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/repository/ReviewJobRepository.java
+/Users/pranjalvashisth/Desktop/finova_flutter_clean/reviewiq/worker-service/src/main/java/com/reviewiq/worker/service/ReviewWorker.java

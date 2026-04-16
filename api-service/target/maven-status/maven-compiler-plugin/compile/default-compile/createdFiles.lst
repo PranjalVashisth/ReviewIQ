@@ -1,0 +1,10 @@
+com/reviewiq/api/entity/ReviewStatus.class
+com/reviewiq/api/dto/ReviewJobResponse.class
+com/reviewiq/api/controller/ReviewJobController.class
+com/reviewiq/api/entity/ReviewJob.class
+com/reviewiq/api/dto/CreateReviewRequest.class
+com/reviewiq/api/config/RabbitConfig.class
+com/reviewiq/api/ApiServiceApplication.class
+com/reviewiq/api/messaging/ReviewRequestedMessage.class
+com/reviewiq/api/repository/ReviewJobRepository.class
+com/reviewiq/api/service/ReviewJobService.class

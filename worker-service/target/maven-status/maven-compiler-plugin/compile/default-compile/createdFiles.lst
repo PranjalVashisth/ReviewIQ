@@ -1,0 +1,11 @@
+com/reviewiq/worker/entity/ReviewStatus.class
+com/reviewiq/worker/client/AiServiceClient$AiReviewResult.class
+com/reviewiq/worker/messaging/ReviewRequestedMessage.class
+com/reviewiq/worker/entity/ReviewJob.class
+com/reviewiq/worker/service/ReviewWorker.class
+com/reviewiq/worker/client/AiServiceClient.class
+com/reviewiq/worker/config/RabbitConfig.class
+com/reviewiq/worker/WorkerServiceApplication.class
+com/reviewiq/worker/client/AiServiceClient$AiReviewRequest.class
+com/reviewiq/worker/repository/ReviewJobRepository.class
+com/reviewiq/worker/client/AiServiceClient$AiReviewResponse.class

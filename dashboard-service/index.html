@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReviewIQ Dashboard</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="app-shell">
+    <section class="hero">
+        <div>
+            <p class="eyebrow">ReviewIQ</p>
+            <h1>AI code review with an async task engine behind it.</h1>
+            <p class="hero-copy">
+                Submit code, watch the queue move, inspect review output, and retry failed jobs from one place.
+            </p>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card">
+                <span class="stat-label">Queue visibility</span>
+                <strong id="queuedCount">0</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Completed reviews</span>
+                <strong id="completedCount">0</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Failed jobs</span>
+                <strong id="failedCount">0</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-grid">
+        <section class="panel form-panel">
+            <div class="panel-header">
+                <h2>Submit Review</h2>
+                <p>Create a review job that gets processed by the worker service.</p>
+            </div>
+
+            <form id="reviewForm" class="review-form">
+                <label>
+                    Repository
+                    <input id="repositoryName" name="repositoryName" placeholder="reviewiq-demo" required>
+                </label>
+                <label>
+                    Branch
+                    <input id="branchName" name="branchName" placeholder="main" required>
+                </label>
+                <label>
+                    Language
+                    <select id="language" name="language">
+                        <option value="java">Java</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="typescript">TypeScript</option>
+                        <option value="python">Python</option>
+                    </select>
+                </label>
+                <label>
+                    Source Code
+                    <textarea id="sourceCode" name="sourceCode" rows="16" required>public class Demo {
+    public void run() {
+        System.out.println("debug");
+        // TODO remove
+    }
+}</textarea>
+                </label>
+                <div class="form-actions">
+                    <button type="submit" id="submitButton">Queue Review</button>
+                    <button type="button" class="ghost-button" id="refreshButton">Refresh Jobs</button>
+                </div>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </section>
+
+        <section class="panel jobs-panel">
+            <div class="panel-header">
+                <h2>Recent Jobs</h2>
+                <p>The latest 25 jobs from the API service.</p>
+            </div>
+            <div id="jobsList" class="jobs-list"></div>
+        </section>
+    </section>
+</main>
+
+<template id="jobCardTemplate">
+    <article class="job-card">
+        <div class="job-topline">
+            <div>
+                <h3 class="job-title"></h3>
+                <p class="job-meta"></p>
+            </div>
+            <span class="job-status"></span>
+        </div>
+        <p class="job-summary"></p>
+        <p class="job-failure"></p>
+        <div class="job-footer">
+            <span class="job-id"></span>
+            <button class="retry-button" type="button">Retry</button>
+        </div>
+    </article>
+</template>
+
+<script src="./app.js"></script>
+</body>
+</html>
